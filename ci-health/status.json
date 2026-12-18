@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T22:33:34+00:00",
+ "generated_at": "2026-12-18T05:57:59+00:00",
  "repo": "BabarZKhan/mlir-aie",
  "window_days": 14,
  "critical": [
@@ -14,84 +14,101 @@
    "main": {
     "passed": 0,
     "failed": 0,
-    "timed_out": 7,
+    "timed_out": 8,
     "runner_lost": 0,
     "no_runner": 0,
-    "cancelled": 7,
+    "cancelled": 6,
     "rate": 0.0
    },
    "latest_main": {
-    "id": 49777193821,
-    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49777193821",
+    "id": 49971968043,
+    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49971968043",
     "status": "completed",
     "conclusion": "cancelled",
-    "created_at": "2026-12-16T10:39:17Z",
-    "run_started_at": "2026-12-16T10:39:17Z",
-    "updated_at": "2026-12-17T03:59:00Z",
+    "created_at": "2026-12-17T03:58:59Z",
+    "run_started_at": "2026-12-17T03:58:59Z",
+    "updated_at": "2026-12-18T03:59:01Z",
     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
     "title": "Build and Test with AIE tools on Ryzen AI",
     "attempt": 1,
-    "outcome": "cancelled",
+    "outcome": "timed_out",
     "waited": 0.1,
-    "took": 1039.7,
+    "took": 1440.0,
     "runners": [],
     "runners_version": 2
    },
    "newest_main": {
-    "id": 49971968043,
-    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49971968043",
+    "id": 50216367751,
+    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50216367751",
     "status": "queued",
     "conclusion": null,
-    "created_at": "2026-12-17T03:58:59Z",
-    "run_started_at": "2026-12-17T03:58:59Z",
-    "updated_at": "2026-12-17T03:59:01Z",
-    "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
+    "created_at": "2026-12-18T03:20:16Z",
+    "run_started_at": "2026-12-18T03:20:16Z",
+    "updated_at": "2026-12-18T03:20:16Z",
+    "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
     "title": "Build and Test with AIE tools on Ryzen AI",
     "attempt": 1
    },
    "latest_main_jobs": [
     {
-     "name": "Pure HRX Build and Run (XRT-free packaging + libhrx dispatch)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49777193821/job/153350788724",
-     "status": "completed",
-     "conclusion": "cancelled",
-     "created_at": "2026-12-16T10:39:18Z",
-     "started_at": "2026-12-16T10:39:18Z",
-     "runner": "",
-     "outcome": "cancelled"
-    },
-    {
      "name": "Pure HRX Build-Only (Windows, XRT-free packaging + HRX C++ compile)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49777193821/job/153350789298",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49971968043/job/154032189733",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-16T10:39:18Z",
-     "started_at": "2026-12-16T10:39:22Z",
-     "runner": "GitHub Actions 1000029208",
+     "created_at": "2026-12-17T03:59:00Z",
+     "started_at": "2026-12-17T03:59:03Z",
+     "runner": "GitHub Actions 1000029272",
      "outcome": "passed"
     },
     {
      "name": "Run Tests and Examples on Ryzen AI (Built from Source) (aie2p-8col)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49777193821/job/153350789423",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49971968043/job/154032190023",
      "status": "completed",
      "conclusion": "cancelled",
-     "created_at": "2026-12-16T10:39:18Z",
-     "started_at": "2026-12-16T10:39:18Z",
+     "created_at": "2026-12-17T03:59:00Z",
+     "started_at": "2026-12-17T03:59:00Z",
      "runner": "",
-     "outcome": "cancelled"
+     "outcome": "timed_out"
+    },
+    {
+     "name": "Pure HRX Build and Run (XRT-free packaging + libhrx dispatch)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49971968043/job/154032190082",
+     "status": "completed",
+     "conclusion": "cancelled",
+     "created_at": "2026-12-17T03:59:00Z",
+     "started_at": "2026-12-17T03:59:00Z",
+     "runner": "",
+     "outcome": "timed_out"
     },
     {
      "name": "Run Tests and Examples on Ryzen AI (Built from Source) (aie2-4col)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49777193821/job/153350789490",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49971968043/job/154032190115",
      "status": "completed",
      "conclusion": "cancelled",
-     "created_at": "2026-12-16T10:39:18Z",
-     "started_at": "2026-12-16T10:39:18Z",
+     "created_at": "2026-12-17T03:59:00Z",
+     "started_at": "2026-12-17T03:59:00Z",
      "runner": "",
-     "outcome": "cancelled"
+     "outcome": "timed_out"
     }
    ],
    "main_runs": [
+    {
+     "id": 49971968043,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49971968043",
+     "status": "completed",
+     "conclusion": "cancelled",
+     "created_at": "2026-12-17T03:58:59Z",
+     "run_started_at": "2026-12-17T03:58:59Z",
+     "updated_at": "2026-12-18T03:59:01Z",
+     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
+     "title": "Build and Test with AIE tools on Ryzen AI",
+     "attempt": 1,
+     "outcome": "timed_out",
+     "waited": 0.1,
+     "took": 1440.0,
+     "runners": [],
+     "runners_version": 2
+    },
     {
      "id": 49777193821,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49777193821",
@@ -312,23 +329,6 @@
      "took": 1030.5,
      "runners": [],
      "runners_version": 2
-    },
-    {
-     "id": 47222740521,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/47222740521",
-     "status": "completed",
-     "conclusion": "cancelled",
-     "created_at": "2026-12-03T22:57:41Z",
-     "run_started_at": "2026-12-03T22:57:41Z",
-     "updated_at": "2026-12-04T12:11:21Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Build and Test with AIE tools on Ryzen AI",
-     "attempt": 1,
-     "outcome": "cancelled",
-     "waited": 0.1,
-     "took": 793.6,
-     "runners": [],
-     "runners_version": 2
     }
    ],
    "pull_requests": {
@@ -360,54 +360,71 @@
    "main": {
     "passed": 0,
     "failed": 0,
-    "timed_out": 7,
+    "timed_out": 8,
     "runner_lost": 0,
     "no_runner": 0,
-    "cancelled": 7,
+    "cancelled": 6,
     "rate": 0.0
    },
    "latest_main": {
-    "id": 49778374594,
-    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49778374594",
+    "id": 49973797273,
+    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49973797273",
     "status": "completed",
     "conclusion": "cancelled",
-    "created_at": "2026-12-16T10:45:50Z",
-    "run_started_at": "2026-12-16T10:45:50Z",
-    "updated_at": "2026-12-17T04:12:32Z",
+    "created_at": "2026-12-17T04:12:22Z",
+    "run_started_at": "2026-12-17T04:12:22Z",
+    "updated_at": "2026-12-18T04:12:24Z",
     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
     "title": "Build and Test with AIE tools on Ryzen AI (Windows)",
     "attempt": 1,
-    "outcome": "cancelled",
+    "outcome": "timed_out",
     "waited": 0,
-    "took": 1046.7,
+    "took": 1440.0,
     "runners": [],
     "runners_version": 2
    },
    "newest_main": {
-    "id": 49973797273,
-    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49973797273",
+    "id": 50217945004,
+    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50217945004",
     "status": "queued",
     "conclusion": null,
-    "created_at": "2026-12-17T04:12:22Z",
-    "run_started_at": "2026-12-17T04:12:22Z",
-    "updated_at": "2026-12-17T04:12:23Z",
-    "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
+    "created_at": "2026-12-18T03:32:41Z",
+    "run_started_at": "2026-12-18T03:32:41Z",
+    "updated_at": "2026-12-18T03:32:41Z",
+    "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
     "title": "Build and Test with AIE tools on Ryzen AI (Windows)",
     "attempt": 1
    },
    "latest_main_jobs": [
     {
      "name": "Run Tests and Examples on Ryzen AI (Built from Source, Windows)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49778374594/job/153354847459",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49973797273/job/154038209635",
      "status": "completed",
      "conclusion": "cancelled",
-     "created_at": "2026-12-16T10:45:52Z",
-     "started_at": "2026-12-16T10:45:52Z",
+     "created_at": "2026-12-17T04:12:23Z",
+     "started_at": "2026-12-17T04:12:23Z",
      "runner": "",
-     "outcome": "cancelled"
+     "outcome": "timed_out"
     }
    ],
    "main_runs": [
+    {
+     "id": 49973797273,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49973797273",
+     "status": "completed",
+     "conclusion": "cancelled",
+     "created_at": "2026-12-17T04:12:22Z",
+     "run_started_at": "2026-12-17T04:12:22Z",
+     "updated_at": "2026-12-18T04:12:24Z",
+     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
+     "title": "Build and Test with AIE tools on Ryzen AI (Windows)",
+     "attempt": 1,
+     "outcome": "timed_out",
+     "waited": 0,
+     "took": 1440.0,
+     "runners": [],
+     "runners_version": 2
+    },
     {
      "id": 49778374594,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49778374594",
@@ -628,23 +645,6 @@
      "took": 1030.7,
      "runners": [],
      "runners_version": 2
-    },
-    {
-     "id": 47224890767,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/47224890767",
-     "status": "completed",
-     "conclusion": "cancelled",
-     "created_at": "2026-12-03T23:10:57Z",
-     "run_started_at": "2026-12-03T23:10:57Z",
-     "updated_at": "2026-12-04T12:24:35Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Build and Test with AIE tools on Ryzen AI (Windows)",
-     "attempt": 1,
-     "outcome": "cancelled",
-     "waited": 0,
-     "took": 793.6,
-     "runners": [],
-     "runners_version": 2
     }
    ],
    "pull_requests": {
@@ -683,36 +683,53 @@
     "rate": 0.467
    },
    "latest_main": {
-    "id": 49972990184,
-    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49972990184",
+    "id": 50217403232,
+    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50217403232",
     "status": "completed",
-    "conclusion": "failure",
-    "created_at": "2026-12-17T04:06:27Z",
-    "run_started_at": "2026-12-17T04:06:27Z",
-    "updated_at": "2026-12-17T04:13:04Z",
-    "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
+    "conclusion": "success",
+    "created_at": "2026-12-18T03:28:23Z",
+    "run_started_at": "2026-12-18T03:28:23Z",
+    "updated_at": "2026-12-18T04:02:12Z",
+    "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
     "title": "Compile across platforms",
     "attempt": 1,
-    "outcome": "failed",
-    "waited": 0.1,
-    "took": 6.6,
+    "outcome": "passed",
+    "waited": 0.4,
+    "took": 33.8,
     "runners": [],
     "runners_version": 2
    },
    "newest_main": {
-    "id": 49972990184,
-    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49972990184",
+    "id": 50217403232,
+    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50217403232",
     "status": "completed",
-    "conclusion": "failure",
-    "created_at": "2026-12-17T04:06:27Z",
-    "run_started_at": "2026-12-17T04:06:27Z",
-    "updated_at": "2026-12-17T04:13:04Z",
-    "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
+    "conclusion": "success",
+    "created_at": "2026-12-18T03:28:23Z",
+    "run_started_at": "2026-12-18T03:28:23Z",
+    "updated_at": "2026-12-18T04:02:12Z",
+    "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
     "title": "Compile across platforms",
     "attempt": 1
    },
    "latest_main_jobs": null,
    "main_runs": [
+    {
+     "id": 50217403232,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50217403232",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-18T03:28:23Z",
+     "run_started_at": "2026-12-18T03:28:23Z",
+     "updated_at": "2026-12-18T04:02:12Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Compile across platforms",
+     "attempt": 1,
+     "outcome": "passed",
+     "waited": 0.4,
+     "took": 33.8,
+     "runners": [],
+     "runners_version": 2
+    },
     {
      "id": 49972990184,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49972990184",
@@ -950,23 +967,6 @@
      "took": 6.2,
      "runners": [],
      "runners_version": 2
-    },
-    {
-     "id": 47223909088,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/47223909088",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-03T23:04:45Z",
-     "run_started_at": "2026-12-03T23:04:45Z",
-     "updated_at": "2026-12-03T23:11:09Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Compile across platforms",
-     "attempt": 1,
-     "outcome": "passed",
-     "waited": 0.1,
-     "took": 6.3,
-     "runners": [],
-     "runners_version": 2
     }
    ],
    "pull_requests": {
@@ -984,8 +984,8 @@
     "flaky": 0,
     "rate": 0.0
    },
-   "minutes_median": 20.6,
-   "minutes_p90": 20.9,
+   "minutes_median": 20.8,
+   "minutes_p90": 33.8,
    "queued_median": 0.1
   },
   {
@@ -1005,36 +1005,53 @@
     "rate": 1.0
    },
    "latest_main": {
-    "id": 49971834236,
-    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49971834236",
+    "id": 50216143154,
+    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50216143154",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-17T03:57:52Z",
-    "run_started_at": "2026-12-17T03:57:52Z",
-    "updated_at": "2026-12-17T04:04:13Z",
-    "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
+    "created_at": "2026-12-18T03:18:32Z",
+    "run_started_at": "2026-12-18T03:18:32Z",
+    "updated_at": "2026-12-18T03:51:10Z",
+    "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
     "title": "Build and Test across Python versions",
     "attempt": 1,
     "outcome": "passed",
     "waited": 0.1,
-    "took": 6.3,
+    "took": 32.6,
     "runners": [],
     "runners_version": 2
    },
    "newest_main": {
-    "id": 49971834236,
-    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49971834236",
+    "id": 50216143154,
+    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50216143154",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-17T03:57:52Z",
-    "run_started_at": "2026-12-17T03:57:52Z",
-    "updated_at": "2026-12-17T04:04:13Z",
-    "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
+    "created_at": "2026-12-18T03:18:32Z",
+    "run_started_at": "2026-12-18T03:18:32Z",
+    "updated_at": "2026-12-18T03:51:10Z",
+    "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
     "title": "Build and Test across Python versions",
     "attempt": 1
    },
    "latest_main_jobs": null,
    "main_runs": [
+    {
+     "id": 50216143154,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50216143154",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-18T03:18:32Z",
+     "run_started_at": "2026-12-18T03:18:32Z",
+     "updated_at": "2026-12-18T03:51:10Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Build and Test across Python versions",
+     "attempt": 1,
+     "outcome": "passed",
+     "waited": 0.1,
+     "took": 32.6,
+     "runners": [],
+     "runners_version": 2
+    },
     {
      "id": 49971834236,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49971834236",
@@ -1272,23 +1289,6 @@
      "took": 6.0,
      "runners": [],
      "runners_version": 2
-    },
-    {
-     "id": 47222463332,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/47222463332",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-03T22:56:00Z",
-     "run_started_at": "2026-12-03T22:56:00Z",
-     "updated_at": "2026-12-03T23:02:16Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Build and Test across Python versions",
-     "attempt": 1,
-     "outcome": "passed",
-     "waited": 0.1,
-     "took": 6.2,
-     "runners": [],
-     "runners_version": 2
     }
    ],
    "pull_requests": {
@@ -1307,7 +1307,7 @@
     "rate": 0.0
    },
    "minutes_median": 6.0,
-   "minutes_p90": 16.6,
+   "minutes_p90": 17.8,
    "queued_median": 0.1
   },
   {
@@ -1327,36 +1327,53 @@
     "rate": 1.0
    },
    "latest_main": {
-    "id": 49973974790,
-    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49973974790",
+    "id": 50218133631,
+    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50218133631",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-17T04:13:40Z",
-    "run_started_at": "2026-12-17T04:13:40Z",
-    "updated_at": "2026-12-17T04:16:22Z",
-    "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
+    "created_at": "2026-12-18T03:34:10Z",
+    "run_started_at": "2026-12-18T03:34:10Z",
+    "updated_at": "2026-12-18T03:43:33Z",
+    "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
     "title": "Lint and Format",
     "attempt": 1,
     "outcome": "passed",
-    "waited": 0.1,
-    "took": 2.6,
+    "waited": 8.3,
+    "took": 9.4,
     "runners": [],
     "runners_version": 2
    },
    "newest_main": {
-    "id": 49973974790,
-    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49973974790",
+    "id": 50218133631,
+    "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50218133631",
     "status": "completed",
     "conclusion": "success",
-    "created_at": "2026-12-17T04:13:40Z",
-    "run_started_at": "2026-12-17T04:13:40Z",
-    "updated_at": "2026-12-17T04:16:22Z",
-    "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
+    "created_at": "2026-12-18T03:34:10Z",
+    "run_started_at": "2026-12-18T03:34:10Z",
+    "updated_at": "2026-12-18T03:43:33Z",
+    "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
     "title": "Lint and Format",
     "attempt": 1
    },
    "latest_main_jobs": null,
    "main_runs": [
+    {
+     "id": 50218133631,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50218133631",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-18T03:34:10Z",
+     "run_started_at": "2026-12-18T03:34:10Z",
+     "updated_at": "2026-12-18T03:43:33Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Lint and Format",
+     "attempt": 1,
+     "outcome": "passed",
+     "waited": 8.3,
+     "took": 9.4,
+     "runners": [],
+     "runners_version": 2
+    },
     {
      "id": 49973974790,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49973974790",
@@ -1594,23 +1611,6 @@
      "took": 2.7,
      "runners": [],
      "runners_version": 2
-    },
-    {
-     "id": 47225161069,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/47225161069",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-03T23:12:39Z",
-     "run_started_at": "2026-12-03T23:12:39Z",
-     "updated_at": "2026-12-03T23:15:41Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Lint and Format",
-     "attempt": 1,
-     "outcome": "passed",
-     "waited": 0.1,
-     "took": 3.0,
-     "runners": [],
-     "runners_version": 2
     }
    ],
    "pull_requests": {
@@ -1629,7 +1629,7 @@
     "rate": 0.0
    },
    "minutes_median": 2.7,
-   "minutes_p90": 3.1,
+   "minutes_p90": 3.5,
    "queued_median": 0.1
   }
  ],
@@ -2100,6 +2100,18 @@
    "why": "early warning that upstream LLVM broke the build",
    "runs": [
     {
+     "id": 50220723021,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50220723021",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-18T03:55:03Z",
+     "run_started_at": "2026-12-18T03:55:03Z",
+     "updated_at": "2026-12-18T03:55:44Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
      "id": 50147944646,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50147944646",
      "status": "completed",
@@ -2227,18 +2239,6 @@
      "created_at": "2026-12-12T05:05:12Z",
      "run_started_at": "2026-12-12T05:05:12Z",
      "updated_at": "2026-12-12T07:24:40Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "MLIR Distro",
-     "attempt": 1
-    },
-    {
-     "id": 48759074585,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/48759074585",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-11T09:57:53Z",
-     "run_started_at": "2026-12-11T09:57:53Z",
-     "updated_at": "2026-12-11T13:45:15Z",
      "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
      "title": "MLIR Distro",
      "attempt": 1
@@ -2406,6 +2406,18 @@
    "why": "the Docker build against Ryzen AI Software",
    "runs": [
     {
+     "id": 50214465351,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50214465351",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-18T03:05:41Z",
+     "run_started_at": "2026-12-18T03:05:41Z",
+     "updated_at": "2026-12-18T03:08:50Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Build and Test with Ryzen AI Sofware",
+     "attempt": 1
+    },
+    {
      "id": 49970877260,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49970877260",
      "status": "completed",
@@ -2533,18 +2545,6 @@
      "created_at": "2026-12-07T05:03:36Z",
      "run_started_at": "2026-12-07T05:03:36Z",
      "updated_at": "2026-12-07T05:06:58Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Build and Test with Ryzen AI Sofware",
-     "attempt": 1
-    },
-    {
-     "id": 47609726017,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/47609726017",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-06T04:45:08Z",
-     "run_started_at": "2026-12-06T04:45:08Z",
-     "updated_at": "2026-12-06T04:48:12Z",
      "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
      "title": "Build and Test with Ryzen AI Sofware",
      "attempt": 1
