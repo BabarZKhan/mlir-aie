@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T12:55:12+00:00",
+ "generated_at": "2026-12-20T21:57:49+00:00",
  "repo": "BabarZKhan/mlir-aie",
  "window_days": 14,
  "critical": [
@@ -1587,11 +1587,11 @@
     {
      "id": 50620087887,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50620087887",
-     "status": "in_progress",
+     "status": "pending",
      "conclusion": null,
      "created_at": "2026-12-20T11:37:31Z",
      "run_started_at": "2026-12-20T11:37:31Z",
-     "updated_at": "2026-12-20T11:37:40Z",
+     "updated_at": "2026-12-20T15:37:52Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
@@ -1599,11 +1599,11 @@
     {
      "id": 50481811563,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50481811563",
-     "status": "pending",
+     "status": "queued",
      "conclusion": null,
      "created_at": "2026-12-19T11:28:31Z",
      "run_started_at": "2026-12-19T11:28:31Z",
-     "updated_at": "2026-12-19T15:28:51Z",
+     "updated_at": "2026-12-20T15:59:21Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
@@ -1625,11 +1625,30 @@
     {
      "name": "runners / pick",
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50620087887/job/156195530006",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-20T11:37:32Z",
      "started_at": "2026-12-20T11:37:39Z",
-     "runner": "GitHub Actions 1000029655"
+     "runner": "GitHub Actions 1000029655",
+     "outcome": "passed"
+    },
+    {
+     "name": "Kernel checks (aie2-4col)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50620087887/job/156273370730",
+     "status": "queued",
+     "conclusion": null,
+     "created_at": "2026-12-20T15:37:52Z",
+     "started_at": "2026-12-20T15:37:52Z",
+     "runner": ""
+    },
+    {
+     "name": "Kernel checks (aie2p-8col)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50620087887/job/156273371212",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-20T15:37:52Z",
+     "started_at": "2026-12-20T15:37:52Z",
+     "runner": null
     }
    ]
   },
@@ -1643,11 +1662,11 @@
     {
      "id": 50627006982,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50627006982",
-     "status": "in_progress",
+     "status": "pending",
      "conclusion": null,
      "created_at": "2026-12-20T12:46:28Z",
      "run_started_at": "2026-12-20T12:46:28Z",
-     "updated_at": "2026-12-20T12:46:37Z",
+     "updated_at": "2026-12-20T16:47:41Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Component Checks",
      "attempt": 1
@@ -1667,11 +1686,11 @@
     {
      "id": 50302603546,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50302603546",
-     "status": "queued",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "cancelled",
      "created_at": "2026-12-18T13:13:21Z",
      "run_started_at": "2026-12-18T13:13:21Z",
-     "updated_at": "2026-12-19T15:59:21Z",
+     "updated_at": "2026-12-20T15:58:44Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Component Checks",
      "attempt": 1
@@ -1681,20 +1700,31 @@
     {
      "name": "SA placer seed sweep (CPU-only)",
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50627006982/job/156217082857",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-20T12:46:28Z",
      "started_at": "2026-12-20T12:46:37Z",
-     "runner": "GitHub Actions 1000029656"
+     "runner": "GitHub Actions 1000029656",
+     "outcome": "passed"
     },
     {
      "name": "runners / pick",
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50627006982/job/156217083165",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-20T12:46:28Z",
      "started_at": "2026-12-20T12:46:36Z",
-     "runner": "GitHub Actions 1000029657"
+     "runner": "GitHub Actions 1000029657",
+     "outcome": "passed"
+    },
+    {
+     "name": "Design checks on hardware (mobilenet, llama, yolo26n; npu2)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50627006982/job/156296882642",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-20T16:47:41Z",
+     "started_at": "2026-12-20T16:47:41Z",
+     "runner": null
     }
    ]
   },
@@ -2206,6 +2236,18 @@
    "why": "early warning that upstream LLVM broke the build",
    "runs": [
     {
+     "id": 50652588159,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50652588159",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-20T16:48:51Z",
+     "run_started_at": "2026-12-20T16:48:51Z",
+     "updated_at": "2026-12-20T17:17:54Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
      "id": 50610116578,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50610116578",
      "status": "completed",
@@ -2333,18 +2375,6 @@
      "created_at": "2026-12-17T20:16:11Z",
      "run_started_at": "2026-12-17T20:16:11Z",
      "updated_at": "2026-12-17T21:17:58Z",
-     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
-     "title": "MLIR Distro",
-     "attempt": 1
-    },
-    {
-     "id": 50080692534,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50080692534",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-17T14:51:07Z",
-     "run_started_at": "2026-12-17T14:51:07Z",
-     "updated_at": "2026-12-17T19:11:17Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "MLIR Distro",
      "attempt": 1
