@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T14:40:18+00:00",
+ "generated_at": "2026-12-22T23:36:17+00:00",
  "repo": "BabarZKhan/mlir-aie",
  "window_days": 14,
  "critical": [
@@ -1587,11 +1587,11 @@
     {
      "id": 51069501843,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51069501843",
-     "status": "in_progress",
+     "status": "pending",
      "conclusion": null,
      "created_at": "2026-12-22T13:28:14Z",
      "run_started_at": "2026-12-22T13:28:14Z",
-     "updated_at": "2026-12-22T13:28:24Z",
+     "updated_at": "2026-12-22T17:29:03Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
@@ -1611,11 +1611,11 @@
     {
      "id": 50620087887,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50620087887",
-     "status": "pending",
+     "status": "queued",
      "conclusion": null,
      "created_at": "2026-12-20T11:37:31Z",
      "run_started_at": "2026-12-20T11:37:31Z",
-     "updated_at": "2026-12-20T15:37:52Z",
+     "updated_at": "2026-12-22T15:59:22Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
@@ -1649,11 +1649,30 @@
     {
      "name": "runners / pick",
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51069501843/job/157686161997",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-22T13:28:15Z",
      "started_at": "2026-12-22T13:28:23Z",
-     "runner": "GitHub Actions 1000029844"
+     "runner": "GitHub Actions 1000029844",
+     "outcome": "passed"
+    },
+    {
+     "name": "Kernel checks (aie2p-8col)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51069501843/job/157874507679",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-22T17:29:03Z",
+     "started_at": "2026-12-22T17:29:03Z",
+     "runner": null
+    },
+    {
+     "name": "Kernel checks (aie2-4col)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51069501843/job/157874508493",
+     "status": "queued",
+     "conclusion": null,
+     "created_at": "2026-12-22T17:29:03Z",
+     "started_at": "2026-12-22T17:29:03Z",
+     "runner": ""
     }
    ]
   },
@@ -1667,11 +1686,11 @@
     {
      "id": 51082684361,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51082684361",
-     "status": "in_progress",
+     "status": "pending",
      "conclusion": null,
      "created_at": "2026-12-22T14:29:41Z",
      "run_started_at": "2026-12-22T14:29:41Z",
-     "updated_at": "2026-12-22T14:30:01Z",
+     "updated_at": "2026-12-22T18:30:22Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Component Checks",
      "attempt": 1
@@ -1703,11 +1722,11 @@
     {
      "id": 50488501312,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50488501312",
-     "status": "queued",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "cancelled",
      "created_at": "2026-12-19T12:40:04Z",
      "run_started_at": "2026-12-19T12:40:04Z",
-     "updated_at": "2026-12-21T15:59:22Z",
+     "updated_at": "2026-12-22T15:58:48Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Component Checks",
      "attempt": 1
@@ -1729,20 +1748,31 @@
     {
      "name": "SA placer seed sweep (CPU-only)",
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51082684361/job/157731705742",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-22T14:29:42Z",
      "started_at": "2026-12-22T14:29:48Z",
-     "runner": "GitHub Actions 1000029846"
+     "runner": "GitHub Actions 1000029846",
+     "outcome": "passed"
     },
     {
      "name": "runners / pick",
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51082684361/job/157731706291",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-22T14:29:42Z",
      "started_at": "2026-12-22T14:30:00Z",
-     "runner": "GitHub Actions 1000029845"
+     "runner": "GitHub Actions 1000029845",
+     "outcome": "passed"
+    },
+    {
+     "name": "Design checks on hardware (mobilenet, llama, yolo26n; npu2)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51082684361/job/157921388032",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-22T18:30:22Z",
+     "started_at": "2026-12-22T18:30:22Z",
+     "runner": null
     }
    ]
   },
@@ -2278,6 +2308,30 @@
    "why": "early warning that upstream LLVM broke the build",
    "runs": [
     {
+     "id": 51171457094,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51171457094",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-22T21:13:49Z",
+     "run_started_at": "2026-12-22T21:13:49Z",
+     "updated_at": "2026-12-22T21:14:14Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 51096955384,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51096955384",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-22T15:32:30Z",
+     "run_started_at": "2026-12-22T15:32:30Z",
+     "updated_at": "2026-12-22T19:07:18Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
      "id": 50981802813,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50981802813",
      "status": "completed",
@@ -2393,30 +2447,6 @@
      "created_at": "2026-12-19T16:30:09Z",
      "run_started_at": "2026-12-19T16:30:09Z",
      "updated_at": "2026-12-19T18:48:57Z",
-     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
-     "title": "MLIR Distro",
-     "attempt": 1
-    },
-    {
-     "id": 50472908672,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50472908672",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-19T09:51:19Z",
-     "run_started_at": "2026-12-19T09:51:19Z",
-     "updated_at": "2026-12-19T10:14:35Z",
-     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
-     "title": "MLIR Distro",
-     "attempt": 1
-    },
-    {
-     "id": 50439912869,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50439912869",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-19T03:50:58Z",
-     "run_started_at": "2026-12-19T03:50:58Z",
-     "updated_at": "2026-12-19T04:44:15Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "MLIR Distro",
      "attempt": 1
@@ -3152,6 +3182,18 @@
    "why": "the supply-chain scan, to the Security tab",
    "runs": [
     {
+     "id": 51092691128,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51092691128",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-22T15:13:59Z",
+     "run_started_at": "2026-12-22T15:13:59Z",
+     "updated_at": "2026-12-22T15:15:03Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
      "id": 49706828152,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49706828152",
      "status": "completed",
@@ -3279,18 +3321,6 @@
      "created_at": "2026-10-06T14:24:12Z",
      "run_started_at": "2026-10-06T14:24:12Z",
      "updated_at": "2026-10-06T14:25:14Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Scorecard supply-chain security",
-     "attempt": 1
-    },
-    {
-     "id": 36581247186,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/36581247186",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-09-29T14:15:04Z",
-     "run_started_at": "2026-09-29T14:15:04Z",
-     "updated_at": "2026-09-29T14:16:03Z",
      "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
      "title": "Scorecard supply-chain security",
      "attempt": 1
