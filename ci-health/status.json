@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T14:26:35+00:00",
+ "generated_at": "2026-12-23T23:33:32+00:00",
  "repo": "BabarZKhan/mlir-aie",
  "window_days": 14,
  "critical": [
@@ -1587,11 +1587,11 @@
     {
      "id": 51339310255,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51339310255",
-     "status": "in_progress",
+     "status": "pending",
      "conclusion": null,
      "created_at": "2026-12-23T13:05:06Z",
      "run_started_at": "2026-12-23T13:05:06Z",
-     "updated_at": "2026-12-23T13:05:14Z",
+     "updated_at": "2026-12-23T17:05:42Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
@@ -1623,11 +1623,11 @@
     {
      "id": 50620087887,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50620087887",
-     "status": "queued",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "cancelled",
      "created_at": "2026-12-20T11:37:31Z",
      "run_started_at": "2026-12-20T11:37:31Z",
-     "updated_at": "2026-12-22T15:59:22Z",
+     "updated_at": "2026-12-23T15:59:11Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
@@ -1661,11 +1661,30 @@
     {
      "name": "runners / pick",
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51339310255/job/158606180635",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-23T13:05:07Z",
      "started_at": "2026-12-23T13:05:14Z",
-     "runner": "GitHub Actions 1000029939"
+     "runner": "GitHub Actions 1000029939",
+     "outcome": "passed"
+    },
+    {
+     "name": "Kernel checks (aie2p-8col)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51339310255/job/158781099383",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-23T17:05:42Z",
+     "started_at": "2026-12-23T17:05:42Z",
+     "runner": null
+    },
+    {
+     "name": "Kernel checks (aie2-4col)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51339310255/job/158781099825",
+     "status": "queued",
+     "conclusion": null,
+     "created_at": "2026-12-23T17:05:42Z",
+     "started_at": "2026-12-23T17:05:42Z",
+     "runner": ""
     }
    ]
   },
@@ -1679,11 +1698,11 @@
     {
      "id": 51352988329,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51352988329",
-     "status": "in_progress",
+     "status": "pending",
      "conclusion": null,
      "created_at": "2026-12-23T14:13:13Z",
      "run_started_at": "2026-12-23T14:13:13Z",
-     "updated_at": "2026-12-23T14:13:21Z",
+     "updated_at": "2026-12-23T18:13:37Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Component Checks",
      "attempt": 1
@@ -1715,11 +1734,11 @@
     {
      "id": 50627006982,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50627006982",
-     "status": "pending",
+     "status": "queued",
      "conclusion": null,
      "created_at": "2026-12-20T12:46:28Z",
      "run_started_at": "2026-12-20T12:46:28Z",
-     "updated_at": "2026-12-20T16:47:41Z",
+     "updated_at": "2026-12-23T15:59:23Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Component Checks",
      "attempt": 1
@@ -1753,20 +1772,31 @@
     {
      "name": "SA placer seed sweep (CPU-only)",
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51352988329/job/158653184721",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-23T14:13:14Z",
      "started_at": "2026-12-23T14:13:20Z",
-     "runner": "GitHub Actions 1000029940"
+     "runner": "GitHub Actions 1000029940",
+     "outcome": "passed"
     },
     {
      "name": "runners / pick",
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51352988329/job/158653185054",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-23T14:13:14Z",
      "started_at": "2026-12-23T14:13:21Z",
-     "runner": "GitHub Actions 1000029941"
+     "runner": "GitHub Actions 1000029941",
+     "outcome": "passed"
+    },
+    {
+     "name": "Design checks on hardware (mobilenet, llama, yolo26n; npu2)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51352988329/job/158830113585",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-23T18:13:37Z",
+     "started_at": "2026-12-23T18:13:37Z",
+     "runner": null
     }
    ]
   },
@@ -2314,6 +2344,30 @@
    "why": "early warning that upstream LLVM broke the build",
    "runs": [
     {
+     "id": 51437465783,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51437465783",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-23T21:03:01Z",
+     "run_started_at": "2026-12-23T21:03:01Z",
+     "updated_at": "2026-12-23T23:23:32Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 51369217034,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51369217034",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-23T15:29:27Z",
+     "run_started_at": "2026-12-23T15:29:27Z",
+     "updated_at": "2026-12-23T16:20:19Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
      "id": 51249996083,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51249996083",
      "status": "completed",
@@ -2429,30 +2483,6 @@
      "created_at": "2026-12-20T09:54:24Z",
      "run_started_at": "2026-12-20T09:54:24Z",
      "updated_at": "2026-12-20T10:17:45Z",
-     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
-     "title": "MLIR Distro",
-     "attempt": 1
-    },
-    {
-     "id": 50576678034,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50576678034",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-20T03:38:56Z",
-     "run_started_at": "2026-12-20T03:38:56Z",
-     "updated_at": "2026-12-20T04:02:49Z",
-     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
-     "title": "MLIR Distro",
-     "attempt": 1
-    },
-    {
-     "id": 50549603625,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50549603625",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-19T22:45:13Z",
-     "run_started_at": "2026-12-19T22:45:13Z",
-     "updated_at": "2026-12-19T23:52:01Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "MLIR Distro",
      "attempt": 1
