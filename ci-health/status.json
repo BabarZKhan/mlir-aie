@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25T07:04:42+00:00",
+ "generated_at": "2026-12-25T19:04:52+00:00",
  "repo": "BabarZKhan/mlir-aie",
  "window_days": 14,
  "critical": [
@@ -10,11 +10,11 @@
    "every": 24,
    "legs": true,
    "why": "lit and IRON tests on npu1 and npu2; the only hardware test of main",
-   "runs": 16,
+   "runs": 15,
    "main": {
     "passed": 0,
     "failed": 0,
-    "timed_out": 7,
+    "timed_out": 6,
     "runner_lost": 0,
     "no_runner": 0,
     "cancelled": 7,
@@ -332,23 +332,6 @@
      "took": 1312.1,
      "runners": [],
      "runners_version": 2
-    },
-    {
-     "id": 48787092194,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/48787092194",
-     "status": "completed",
-     "conclusion": "cancelled",
-     "created_at": "2026-12-11T12:56:18Z",
-     "run_started_at": "2026-12-11T12:56:18Z",
-     "updated_at": "2026-12-12T12:56:20Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Build and Test with AIE tools on Ryzen AI",
-     "attempt": 1,
-     "outcome": "timed_out",
-     "waited": 0.0,
-     "took": 1440.0,
-     "runners": [],
-     "runners_version": 2
     }
    ],
    "pull_requests": {
@@ -368,7 +351,7 @@
    },
    "minutes_median": null,
    "minutes_p90": null,
-   "queued_median": 0.0
+   "queued_median": 0.1
   },
   {
    "file": "buildAndTestRyzenAIWindows.yml",
@@ -376,11 +359,11 @@
    "every": 24,
    "legs": true,
    "why": "the same on a Windows Strix Halo machine",
-   "runs": 16,
+   "runs": 15,
    "main": {
     "passed": 0,
     "failed": 0,
-    "timed_out": 7,
+    "timed_out": 6,
     "runner_lost": 0,
     "no_runner": 0,
     "cancelled": 7,
@@ -648,23 +631,6 @@
      "took": 1312.3,
      "runners": [],
      "runners_version": 2
-    },
-    {
-     "id": 48788998971,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/48788998971",
-     "status": "completed",
-     "conclusion": "cancelled",
-     "created_at": "2026-12-11T13:08:04Z",
-     "run_started_at": "2026-12-11T13:08:04Z",
-     "updated_at": "2026-12-12T13:08:05Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Build and Test with AIE tools on Ryzen AI (Windows)",
-     "attempt": 1,
-     "outcome": "timed_out",
-     "waited": 0,
-     "took": 1440.0,
-     "runners": [],
-     "runners_version": 2
     }
    ],
    "pull_requests": {
@@ -692,15 +658,15 @@
    "every": 24,
    "legs": false,
    "why": "compilers, assertions and RTTI on Linux and Windows",
-   "runs": 16,
+   "runs": 15,
    "main": {
     "passed": 8,
-    "failed": 7,
+    "failed": 6,
     "timed_out": 0,
     "runner_lost": 0,
     "no_runner": 0,
     "cancelled": 0,
-    "rate": 0.533
+    "rate": 0.571
    },
    "latest_main": {
     "id": 51721351357,
@@ -970,23 +936,6 @@
      "took": 11.9,
      "runners": [],
      "runners_version": 2
-    },
-    {
-     "id": 48787954138,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/48787954138",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-11T13:01:41Z",
-     "run_started_at": "2026-12-11T13:01:41Z",
-     "updated_at": "2026-12-11T13:08:02Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Compile across platforms",
-     "attempt": 1,
-     "outcome": "failed",
-     "waited": 0.1,
-     "took": 6.3,
-     "runners": [],
-     "runners_version": 2
     }
    ],
    "pull_requests": {
@@ -1014,9 +963,9 @@
    "every": 24,
    "legs": false,
    "why": "the tests on each supported Python",
-   "runs": 16,
+   "runs": 15,
    "main": {
-    "passed": 15,
+    "passed": 14,
     "failed": 0,
     "timed_out": 0,
     "runner_lost": 0,
@@ -1292,23 +1241,6 @@
      "took": 5.6,
      "runners": [],
      "runners_version": 2
-    },
-    {
-     "id": 48786763337,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/48786763337",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-11T12:54:16Z",
-     "run_started_at": "2026-12-11T12:54:16Z",
-     "updated_at": "2026-12-11T12:59:30Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Build and Test across Python versions",
-     "attempt": 1,
-     "outcome": "passed",
-     "waited": 0.1,
-     "took": 5.2,
-     "runners": [],
-     "runners_version": 2
     }
    ],
    "pull_requests": {
@@ -1336,9 +1268,9 @@
    "every": 24,
    "legs": false,
    "why": "clang-tidy, pyright and the docs checks",
-   "runs": 16,
+   "runs": 15,
    "main": {
-    "passed": 15,
+    "passed": 14,
     "failed": 0,
     "timed_out": 0,
     "runner_lost": 0,
@@ -1614,23 +1546,6 @@
      "took": 3.1,
      "runners": [],
      "runners_version": 2
-    },
-    {
-     "id": 48789203526,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/48789203526",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-11T13:09:19Z",
-     "run_started_at": "2026-12-11T13:09:19Z",
-     "updated_at": "2026-12-11T13:12:13Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Lint and Format",
-     "attempt": 1,
-     "outcome": "passed",
-     "waited": 0.1,
-     "took": 2.9,
-     "runners": [],
-     "runners_version": 2
     }
    ],
    "pull_requests": {
@@ -1670,6 +1585,18 @@
    "why": "the Kernels section's numbers; a leg that found no runner publishes nothing",
    "runs": [
     {
+     "id": 51789122840,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51789122840",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-25T13:01:45Z",
+     "run_started_at": "2026-12-25T13:01:45Z",
+     "updated_at": "2026-12-25T17:02:16Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Nightly Kernel Checks on Ryzen AI",
+     "attempt": 1
+    },
+    {
      "id": 51592338972,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51592338972",
      "status": "pending",
@@ -1708,11 +1635,11 @@
     {
      "id": 50819317380,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50819317380",
-     "status": "queued",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "cancelled",
      "created_at": "2026-12-21T14:12:40Z",
      "run_started_at": "2026-12-21T14:12:40Z",
-     "updated_at": "2026-12-24T15:59:24Z",
+     "updated_at": "2026-12-25T15:59:05Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
@@ -1757,31 +1684,31 @@
    "jobs": [
     {
      "name": "runners / pick",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51592338972/job/159460522713",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51789122840/job/160106097201",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T13:13:25Z",
-     "started_at": "2026-12-24T13:13:32Z",
-     "runner": "GitHub Actions 1000030036",
+     "created_at": "2026-12-25T13:01:46Z",
+     "started_at": "2026-12-25T13:01:52Z",
+     "runner": "GitHub Actions 1000030129",
      "outcome": "passed"
     },
     {
-     "name": "Kernel checks (aie2-4col)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51592338972/job/159594179882",
-     "status": "queued",
-     "conclusion": null,
-     "created_at": "2026-12-24T17:14:03Z",
-     "started_at": "2026-12-24T17:14:03Z",
-     "runner": ""
-    },
-    {
      "name": "Kernel checks (aie2p-8col)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51592338972/job/159594180721",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51789122840/job/160200413066",
      "status": "pending",
      "conclusion": null,
-     "created_at": "2026-12-24T17:14:03Z",
-     "started_at": "2026-12-24T17:14:03Z",
+     "created_at": "2026-12-25T17:02:16Z",
+     "started_at": "2026-12-25T17:02:16Z",
      "runner": null
+    },
+    {
+     "name": "Kernel checks (aie2-4col)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51789122840/job/160200413324",
+     "status": "queued",
+     "conclusion": null,
+     "created_at": "2026-12-25T17:02:16Z",
+     "started_at": "2026-12-25T17:02:16Z",
+     "runner": ""
     }
    ]
   },
@@ -1792,6 +1719,18 @@
    "legs": true,
    "why": "the Performance and Placement sections' numbers",
    "runs": [
+    {
+     "id": 51797759812,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51797759812",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-25T14:12:24Z",
+     "run_started_at": "2026-12-25T14:12:24Z",
+     "updated_at": "2026-12-25T18:13:00Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Nightly Component Checks",
+     "attempt": 1
+    },
     {
      "id": 51602602665,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51602602665",
@@ -1831,11 +1770,11 @@
     {
      "id": 50840412401,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50840412401",
-     "status": "pending",
+     "status": "queued",
      "conclusion": null,
      "created_at": "2026-12-21T15:59:26Z",
      "run_started_at": "2026-12-21T15:59:26Z",
-     "updated_at": "2026-12-21T20:00:10Z",
+     "updated_at": "2026-12-25T15:59:24Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Nightly Component Checks",
      "attempt": 1
@@ -1879,32 +1818,32 @@
    ],
    "jobs": [
     {
-     "name": "SA placer seed sweep (CPU-only)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51602602665/job/159494802332",
+     "name": "runners / pick",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51797759812/job/160133631577",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T14:15:38Z",
-     "started_at": "2026-12-24T14:15:44Z",
-     "runner": "GitHub Actions 1000030037",
+     "created_at": "2026-12-25T14:12:25Z",
+     "started_at": "2026-12-25T14:12:32Z",
+     "runner": "GitHub Actions 1000030130",
      "outcome": "passed"
     },
     {
-     "name": "runners / pick",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51602602665/job/159494802745",
+     "name": "SA placer seed sweep (CPU-only)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51797759812/job/160133631975",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T14:15:38Z",
-     "started_at": "2026-12-24T14:15:44Z",
-     "runner": "GitHub Actions 1000030038",
+     "created_at": "2026-12-25T14:12:25Z",
+     "started_at": "2026-12-25T14:12:32Z",
+     "runner": "GitHub Actions 1000030131",
      "outcome": "passed"
     },
     {
      "name": "Design checks on hardware (mobilenet, llama, yolo26n; npu2)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51602602665/job/159626960922",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51797759812/job/160227993843",
      "status": "pending",
      "conclusion": null,
-     "created_at": "2026-12-24T18:16:33Z",
-     "started_at": "2026-12-24T18:16:33Z",
+     "created_at": "2026-12-25T18:13:00Z",
+     "started_at": "2026-12-25T18:13:00Z",
      "runner": null
     }
    ]
@@ -1916,6 +1855,18 @@
    "legs": true,
    "why": "the buffer allocator and the packet router against their models at many times check-aie's scale; the Routing and Placement sections' numbers",
    "runs": [
+    {
+     "id": 51772429617,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T10:43:47Z",
+     "run_started_at": "2026-12-25T10:43:47Z",
+     "updated_at": "2026-12-25T11:20:52Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Model-based tests",
+     "attempt": 1
+    },
     {
      "id": 51566776240,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240",
@@ -2004,122 +1955,122 @@
    "jobs": [
     {
      "name": "Build, allocator and router lit tests",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159375253789",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160052752798",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T10:34:54Z",
-     "started_at": "2026-12-24T10:35:01Z",
-     "runner": "GitHub Actions 1000030003",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router properties, xcvc1902",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159393362726",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:17Z",
-     "started_at": "2026-12-24T11:08:23Z",
-     "runner": "GitHub Actions 1000030020",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router hops-on, npu2",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159393362764",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:17Z",
-     "started_at": "2026-12-24T11:11:25Z",
-     "runner": "GitHub Actions 1000030028",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router properties, npu2",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159393362791",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:17Z",
-     "started_at": "2026-12-24T11:11:06Z",
-     "runner": "GitHub Actions 1000030025",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router hops-on, npu1",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159393362843",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:17Z",
-     "started_at": "2026-12-24T11:10:50Z",
-     "runner": "GitHub Actions 1000030024",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router hops-on, xcvc1902",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159393362854",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:17Z",
-     "started_at": "2026-12-24T11:08:23Z",
-     "runner": "GitHub Actions 1000030022",
+     "created_at": "2026-12-25T10:43:47Z",
+     "started_at": "2026-12-25T10:43:54Z",
+     "runner": "GitHub Actions 1000030096",
      "outcome": "passed"
     },
     {
      "name": "Router hops-off, npu2",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159393362906",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160062354772",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T11:08:17Z",
-     "started_at": "2026-12-24T11:10:23Z",
-     "runner": "GitHub Actions 1000030023",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router properties, npu1",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159393362921",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:17Z",
-     "started_at": "2026-12-24T11:11:19Z",
-     "runner": "GitHub Actions 1000030027",
+     "created_at": "2026-12-25T11:08:24Z",
+     "started_at": "2026-12-25T11:08:30Z",
+     "runner": "GitHub Actions 1000030103",
      "outcome": "passed"
     },
     {
      "name": "Router hops-off, npu1",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159393363042",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160062354809",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T11:08:17Z",
-     "started_at": "2026-12-24T11:08:24Z",
-     "runner": "GitHub Actions 1000030021",
+     "created_at": "2026-12-25T11:08:24Z",
+     "started_at": "2026-12-25T11:08:35Z",
+     "runner": "GitHub Actions 1000030099",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router properties, xcvc1902",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160062354822",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:08:24Z",
+     "started_at": "2026-12-25T11:08:30Z",
+     "runner": "GitHub Actions 1000030100",
      "outcome": "passed"
     },
     {
      "name": "Router hops-off, xcvc1902",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159393363247",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160062354826",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T11:08:17Z",
-     "started_at": "2026-12-24T11:11:07Z",
-     "runner": "GitHub Actions 1000030026",
+     "created_at": "2026-12-25T11:08:24Z",
+     "started_at": "2026-12-25T11:08:31Z",
+     "runner": "GitHub Actions 1000030104",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router hops-on, npu2",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160062354831",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:08:24Z",
+     "started_at": "2026-12-25T11:08:45Z",
+     "runner": "GitHub Actions 1000030101",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router properties, npu1",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160062354836",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:08:24Z",
+     "started_at": "2026-12-25T11:08:30Z",
+     "runner": "GitHub Actions 1000030105",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router properties, npu2",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160062354842",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:08:24Z",
+     "started_at": "2026-12-25T11:08:30Z",
+     "runner": "GitHub Actions 1000030098",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router hops-on, npu1",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160062354855",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:08:24Z",
+     "started_at": "2026-12-25T11:08:30Z",
+     "runner": "GitHub Actions 1000030097",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router hops-on, xcvc1902",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160062354927",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:08:24Z",
+     "started_at": "2026-12-25T11:08:29Z",
+     "runner": "GitHub Actions 1000030102",
      "outcome": "passed"
     },
     {
      "name": "Collect results",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159402135820",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160066961814",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T11:24:26Z",
-     "started_at": "2026-12-24T11:24:32Z",
-     "runner": "GitHub Actions 1000030032",
+     "created_at": "2026-12-25T11:19:59Z",
+     "started_at": "2026-12-25T11:20:07Z",
+     "runner": "GitHub Actions 1000030122",
      "outcome": "passed"
     },
     {
      "name": "publish",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51566776240/job/159402302395",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51772429617/job/160067082369",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T11:24:45Z",
-     "started_at": "2026-12-24T11:24:52Z",
-     "runner": "GitHub Actions 1000030033",
+     "created_at": "2026-12-25T11:20:17Z",
+     "started_at": "2026-12-25T11:20:34Z",
+     "runner": "GitHub Actions 1000030124",
      "outcome": "passed"
     }
    ]
@@ -2132,13 +2083,25 @@
    "why": "refreshes the latest-wheels releases users install from",
    "runs": [
     {
-     "id": 51572195074,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074",
+     "id": 51776555650,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650",
      "status": "queued",
      "conclusion": null,
+     "created_at": "2026-12-25T11:17:22Z",
+     "run_started_at": "2026-12-25T11:17:22Z",
+     "updated_at": "2026-12-25T11:46:30Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
+    {
+     "id": 51572195074,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074",
+     "status": "completed",
+     "conclusion": "cancelled",
      "created_at": "2026-12-24T11:08:14Z",
      "run_started_at": "2026-12-24T11:08:14Z",
-     "updated_at": "2026-12-24T11:33:03Z",
+     "updated_at": "2026-12-25T11:17:23Z",
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "Publish Ryzen AI wheels",
      "attempt": 1
@@ -2262,198 +2225,186 @@
      "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
      "title": "Publish Ryzen AI wheels",
      "attempt": 1
-    },
-    {
-     "id": 49148976305,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49148976305",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-13T18:46:53Z",
-     "run_started_at": "2026-12-13T18:46:53Z",
-     "updated_at": "2026-12-14T19:12:52Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Publish Ryzen AI wheels",
-     "attempt": 1
     }
    ],
    "jobs": [
     {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheel (Windows 3.13 RTTI ON)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357206",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:19Z",
-     "runner": "GitHub Actions 1000030004",
-     "outcome": "passed"
-    },
-    {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.14, OFF)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357565",
+     "name": "Build Linux wheels / Build and upload mlir_aie wheel (Linux 3.12 RTTI ON)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065947774",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:24Z",
-     "runner": "GitHub Actions 1000030006",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.13, OFF)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357612",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:24Z",
-     "runner": "GitHub Actions 1000030012",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:45Z",
+     "runner": "GitHub Actions 1000030106",
      "outcome": "failed"
     },
     {
      "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.12, OFF)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357670",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948061",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:24Z",
-     "runner": "GitHub Actions 1000030010",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:30Z",
+     "runner": "GitHub Actions 1000030110",
      "outcome": "failed"
     },
     {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.13, OFF)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357719",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:19Z",
-     "runner": "GitHub Actions 1000030005",
-     "outcome": "passed"
-    },
-    {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.14, ON)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357752",
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.14, OFF)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948140",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:23Z",
-     "runner": "GitHub Actions 1000030007",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.12, OFF)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357765",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:19Z",
-     "runner": "GitHub Actions 1000030015",
-     "outcome": "passed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.11, OFF)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357767",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:19Z",
-     "runner": "GitHub Actions 1000030018",
-     "outcome": "passed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, ON)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357777",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:20Z",
-     "runner": "GitHub Actions 1000030017",
-     "outcome": "passed"
-    },
-    {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.13, ON)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357870",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:35Z",
-     "runner": "GitHub Actions 1000030009",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:30Z",
+     "runner": "GitHub Actions 1000030107",
      "outcome": "failed"
     },
     {
      "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.12, ON)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357879",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948155",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:19Z",
-     "runner": "GitHub Actions 1000030016",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:26Z",
+     "runner": "GitHub Actions 1000030119",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.11, OFF)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948159",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:27Z",
+     "runner": "GitHub Actions 1000030115",
      "outcome": "passed"
     },
     {
      "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, OFF)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357883",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948184",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:19Z",
-     "runner": "GitHub Actions 1000030014",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:26Z",
+     "runner": "GitHub Actions 1000030117",
      "outcome": "passed"
     },
     {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheel (Linux 3.12 RTTI ON)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357908",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:24Z",
-     "runner": "GitHub Actions 1000030011",
-     "outcome": "failed"
-    },
-    {
      "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.11, OFF)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357920",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948200",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:23Z",
-     "runner": "GitHub Actions 1000030008",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:30Z",
+     "runner": "GitHub Actions 1000030108",
      "outcome": "failed"
     },
     {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.11, ON)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393357924",
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.13, OFF)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948216",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:24Z",
-     "runner": "GitHub Actions 1000030013",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:30Z",
+     "runner": "GitHub Actions 1000030109",
      "outcome": "failed"
     },
     {
      "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.11, ON)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159393358036",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948237",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T11:08:16Z",
-     "started_at": "2026-12-24T11:08:19Z",
-     "runner": "GitHub Actions 1000030019",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:26Z",
+     "runner": "GitHub Actions 1000030121",
      "outcome": "passed"
     },
     {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheel (Windows 3.13 RTTI ON)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948252",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:26Z",
+     "runner": "GitHub Actions 1000030114",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.12, OFF)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948273",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:26Z",
+     "runner": "GitHub Actions 1000030120",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.13, OFF)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948296",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:27Z",
+     "runner": "GitHub Actions 1000030116",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.14, ON)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948320",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:31Z",
+     "runner": "GitHub Actions 1000030112",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, ON)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948328",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:27Z",
+     "runner": "GitHub Actions 1000030118",
+     "outcome": "passed"
+    },
+    {
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.11, ON)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948382",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:30Z",
+     "runner": "GitHub Actions 1000030111",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.13, ON)",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160065948411",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-25T11:17:23Z",
+     "started_at": "2026-12-25T11:17:30Z",
+     "runner": "GitHub Actions 1000030113",
+     "outcome": "failed"
+    },
+    {
      "name": "Build Linux wheels / Smoke-Test Wheel on Ryzen AI",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159394978130",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160067198678",
      "status": "completed",
      "conclusion": "skipped",
-     "created_at": "2026-12-24T11:11:13Z",
-     "started_at": "2026-12-24T11:11:13Z",
+     "created_at": "2026-12-25T11:20:35Z",
+     "started_at": "2026-12-25T11:20:35Z",
      "runner": null,
      "outcome": "passed"
     },
     {
      "name": "Build Windows wheels / Smoke-Test Wheel on Ryzen AI (Windows)",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51572195074/job/159406723009",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51776555650/job/160077197478",
      "status": "queued",
      "conclusion": null,
-     "created_at": "2026-12-24T11:33:03Z",
-     "started_at": "2026-12-24T11:33:03Z",
+     "created_at": "2026-12-25T11:46:30Z",
+     "started_at": "2026-12-25T11:46:30Z",
      "runner": ""
     }
    ]
@@ -2464,6 +2415,18 @@
    "every": 4,
    "why": "early warning that upstream LLVM broke the build",
    "runs": [
+    {
+     "id": 51807068432,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51807068432",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T15:27:38Z",
+     "run_started_at": "2026-12-25T15:27:38Z",
+     "updated_at": "2026-12-25T15:57:13Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
     {
      "id": 51725825035,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51725825035",
@@ -2595,18 +2558,6 @@
      "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
      "title": "MLIR Distro",
      "attempt": 1
-    },
-    {
-     "id": 50791561988,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/50791561988",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-21T11:34:00Z",
-     "run_started_at": "2026-12-21T11:34:00Z",
-     "updated_at": "2026-12-21T12:13:49Z",
-     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
-     "title": "MLIR Distro",
-     "attempt": 1
     }
    ],
    "jobs": null
@@ -2617,6 +2568,18 @@
    "every": 24,
    "why": "keeps dev-wheels under 1,000 assets; when it stops, PR wheel uploads fail",
    "runs": [
+    {
+     "id": 51778504690,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51778504690",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-25T11:33:23Z",
+     "run_started_at": "2026-12-25T11:33:23Z",
+     "updated_at": "2026-12-25T11:33:36Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
     {
      "id": 51575781791,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51575781791",
@@ -2745,18 +2708,6 @@
      "created_at": "2026-12-14T20:55:59Z",
      "run_started_at": "2026-12-14T20:55:59Z",
      "updated_at": "2026-12-14T20:56:08Z",
-     "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
-     "title": "Prune release assets",
-     "attempt": 1
-    },
-    {
-     "id": 49151130312,
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/49151130312",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-13T19:07:12Z",
-     "run_started_at": "2026-12-13T19:07:12Z",
-     "updated_at": "2026-12-13T19:07:19Z",
      "head_sha": "af819a802f4e26251d331b47d4a364e70a9c6c54",
      "title": "Prune release assets",
      "attempt": 1
@@ -2925,6 +2876,18 @@
    "why": "coverage, check-aie under ASan, UBSan and TSan, CodeQL C++ and clang-tidy over every file: the Code health section's numbers",
    "runs": [
     {
+     "id": 51759838145,
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51759838145",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-25T09:03:42Z",
+     "run_started_at": "2026-12-25T09:03:42Z",
+     "updated_at": "2026-12-25T11:20:27Z",
+     "head_sha": "8b8a1fd190bb22c003902b7997a087af34c7bd00",
+     "title": "Code health",
+     "attempt": 1
+    },
+    {
      "id": 51549976882,
      "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51549976882",
      "status": "completed",
@@ -3012,52 +2975,52 @@
    "jobs": [
     {
      "name": "clang-tidy, every file",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51549976882/job/159319367829",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51759838145/job/160012212790",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T08:54:37Z",
-     "started_at": "2026-12-24T08:54:44Z",
-     "runner": "GitHub Actions 1000029999",
+     "created_at": "2026-12-25T09:03:42Z",
+     "started_at": "2026-12-25T09:03:50Z",
+     "runner": "GitHub Actions 1000030092",
      "outcome": "passed"
     },
     {
-     "name": "coverage / C/C++ test code coverage",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51549976882/job/159319368154",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-24T08:54:37Z",
-     "started_at": "2026-12-24T08:54:51Z",
-     "runner": "GitHub Actions 1000030000",
-     "outcome": "failed"
-    },
-    {
      "name": "check-aie under ASan and UBSan",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51549976882/job/159319368249",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51759838145/job/160012212997",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T08:54:37Z",
-     "started_at": "2026-12-24T08:54:45Z",
-     "runner": "GitHub Actions 1000030001",
+     "created_at": "2026-12-25T09:03:42Z",
+     "started_at": "2026-12-25T09:03:50Z",
+     "runner": "GitHub Actions 1000030093",
      "outcome": "passed"
     },
     {
      "name": "check-aie under TSan",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51549976882/job/159319368266",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51759838145/job/160012213067",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T08:54:37Z",
-     "started_at": "2026-12-24T08:54:45Z",
-     "runner": "GitHub Actions 1000030002",
+     "created_at": "2026-12-25T09:03:42Z",
+     "started_at": "2026-12-25T09:03:49Z",
+     "runner": "GitHub Actions 1000030094",
      "outcome": "passed"
     },
     {
+     "name": "coverage / C/C++ test code coverage",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51759838145/job/160012213284",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-25T09:03:42Z",
+     "started_at": "2026-12-25T09:03:49Z",
+     "runner": "GitHub Actions 1000030095",
+     "outcome": "failed"
+    },
+    {
      "name": "publish",
-     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51549976882/job/159395076619",
+     "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/51759838145/job/160066986305",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-24T11:11:24Z",
-     "started_at": "2026-12-24T11:11:31Z",
-     "runner": "GitHub Actions 1000030029",
+     "created_at": "2026-12-25T11:20:03Z",
+     "started_at": "2026-12-25T11:20:10Z",
+     "runner": "GitHub Actions 1000030123",
      "outcome": "passed"
     }
    ]
