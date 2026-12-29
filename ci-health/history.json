@@ -578,17 +578,17 @@
      "queued_median": 0
     },
     "buildAndTestMulti.yml": {
-     "main": 0.733,
+     "main": 0.786,
      "pull_requests": null,
      "flaky": 0.0,
      "minutes_median": 34.0,
      "queued_median": 0.1
     },
     "buildAndTestPythons.yml": {
-     "main": 0.933,
+     "main": 0.929,
      "pull_requests": null,
      "flaky": 0.0,
-     "minutes_median": 32.8,
+     "minutes_median": 32.9,
      "queued_median": 0.1
     },
     "lintAndFormat.yml": {
