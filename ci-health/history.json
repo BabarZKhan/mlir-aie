@@ -624,14 +624,14 @@
      "queued_median": 0
     },
     "buildAndTestMulti.yml": {
-     "main": 0.733,
+     "main": 0.786,
      "pull_requests": null,
      "flaky": 0.0,
      "minutes_median": 34.0,
      "queued_median": 0.2
     },
     "buildAndTestPythons.yml": {
-     "main": 0.867,
+     "main": 0.857,
      "pull_requests": null,
      "flaky": 0.0,
      "minutes_median": 32.9,
