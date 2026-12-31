@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "target": "allocator",
- "id": "52734894948",
- "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/52734894948",
- "date": "2026-12-30T10:53:14+00:00",
+ "id": "52954109337",
+ "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/52954109337",
+ "date": "2026-12-31T11:11:38+00:00",
  "commit": {
   "id": "d7345fd81b93aefefe345ac68ce01e436651948f",
   "url": "https://github.com/Xilinx/mlir-aie/commit/d7345fd81b93aefefe345ac68ce01e436651948f",
@@ -12,11 +12,11 @@
  },
  "event": "schedule",
  "pmode": null,
- "device": "AMD EPYC 7763 64-Core Processor",
+ "device": "INTEL(R) XEON(R) PLATINUM 8573C",
  "device_raw": null,
  "provenance": {
   "commit": "d7345fd81b",
-  "cpu": "AMD EPYC 7763 64-Core Processor"
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C"
  },
  "sane": true,
  "published": true,
@@ -47,7 +47,7 @@
     "unit": "fraction"
    },
    "wall_s": {
-    "value": 176.4,
+    "value": 178.7,
     "unit": "s"
    }
   }

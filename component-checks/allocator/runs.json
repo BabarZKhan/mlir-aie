@@ -360,6 +360,33 @@
    "exitstatus": 0,
    "failed": [],
    "truncated": []
+  },
+  {
+   "schema": 1,
+   "target": "allocator",
+   "id": "52954109337",
+   "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/52954109337",
+   "date": "2026-12-31T11:11:38+00:00",
+   "commit": {
+    "id": "d7345fd81b93aefefe345ac68ce01e436651948f",
+    "url": "https://github.com/Xilinx/mlir-aie/commit/d7345fd81b93aefefe345ac68ce01e436651948f",
+    "message": "[AIE] Resolve objectFIFO names in their device, match accesses by name (#4216)",
+    "timestamp": "2026-12-29T21:04:33Z"
+   },
+   "event": "schedule",
+   "pmode": null,
+   "device": "INTEL(R) XEON(R) PLATINUM 8573C",
+   "device_raw": null,
+   "provenance": {
+    "commit": "d7345fd81b",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C"
+   },
+   "sane": true,
+   "published": true,
+   "n_rows": 6,
+   "exitstatus": 0,
+   "failed": [],
+   "truncated": []
   }
  ]
 }
