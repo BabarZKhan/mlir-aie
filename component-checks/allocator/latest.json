@@ -1,22 +1,22 @@
 {
  "schema": 1,
  "target": "allocator",
- "id": "53130971199",
- "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/53130971199",
- "date": "2027-01-01T11:18:26+00:00",
+ "id": "53285080882",
+ "url": "https://github.com/BabarZKhan/mlir-aie/actions/runs/53285080882",
+ "date": "2027-01-02T10:32:00+00:00",
  "commit": {
-  "id": "d7345fd81b93aefefe345ac68ce01e436651948f",
-  "url": "https://github.com/Xilinx/mlir-aie/commit/d7345fd81b93aefefe345ac68ce01e436651948f",
-  "message": "[AIE] Resolve objectFIFO names in their device, match accesses by name (#4216)",
-  "timestamp": "2026-12-29T21:04:33Z"
+  "id": "e78a20e2637cc267957109ad44680ac2841a7335",
+  "url": "https://github.com/Xilinx/mlir-aie/commit/e78a20e2637cc267957109ad44680ac2841a7335",
+  "message": "[AIE] A route endpoint pinned to a channel a runtime task configures by index takes that channel (#4295)",
+  "timestamp": "2027-01-01T07:28:31Z"
  },
  "event": "schedule",
  "pmode": null,
- "device": "Intel(R) Xeon(R) 6975P-C",
+ "device": "AMD EPYC 7763 64-Core Processor",
  "device_raw": null,
  "provenance": {
-  "commit": "d7345fd81b",
-  "cpu": "Intel(R) Xeon(R) 6975P-C"
+  "commit": "e78a20e263",
+  "cpu": "AMD EPYC 7763 64-Core Processor"
  },
  "sane": true,
  "published": true,
@@ -47,7 +47,7 @@
     "unit": "fraction"
    },
    "wall_s": {
-    "value": 216.1,
+    "value": 204.9,
     "unit": "s"
    }
   }
